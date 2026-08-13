@@ -927,6 +927,8 @@ h2 { margin-bottom: 20px; color: #173644; font-size: 27px; font-weight: 800; }
 .project-card p    { font-size: 13.5px; color: #c3cbd6; line-height: 1.65; }
 .project-card a    { display: inline-flex; align-items: center; gap: 6px; color: #4fd1c5; margin-top: 16px; font-weight: 700; font-size: 13.5px; border: 1.5px solid #2d7d73; border-radius: 7px; padding: 6px 14px; transition: .2s; }
 .project-card a:hover { background: #2d7d73; color: #fff; }
+.project-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.project-actions a { margin-top: 0; }
 .number            { color: #f1c75b; font-weight: 900; font-size: 26px; font-family: monospace; line-height: 1; }
 
 /* ============================================================
