@@ -6,6 +6,107 @@
   <title>Education | Himanshu Sharma</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    /* Certificates: single column, full-width layout */
+    .cert-image-grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+    }
+    .cert-image-card{
+      display:flex;
+      flex-direction:row;
+      align-items:center;
+      gap:22px;
+      padding:16px 20px;
+    }
+    .cert-image-thumb-wrap{
+      flex:0 0 140px;
+      max-width:140px;
+    }
+    .cert-image-thumb{
+      width:100%;
+      height:105px;
+      object-fit:cover;
+      border-radius:10px;
+      display:block;
+    }
+    .cert-image-body{
+      flex:1;
+      min-width:0;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:8px;
+    }
+    .cert-image-body h4{
+      font-size:1rem;
+      font-weight:700;
+      line-height:1.35;
+      margin:0;
+      display:-webkit-box;
+      -webkit-line-clamp:1;
+      -webkit-box-orient:vertical;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+    }
+    .cert-body-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      flex-wrap:nowrap;
+    }
+    .cert-body-row p{
+      margin:0;
+      font-size:0.85rem;
+      line-height:1.4;
+      flex:1 1 auto;
+      min-width:0;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      opacity:0.85;
+    }
+    .cert-body-row .cert-view-link{
+      flex:0 0 auto;
+      white-space:nowrap;
+      margin-left:auto;
+    }
+    @media (max-width:640px){
+      .cert-image-card{
+        flex-direction:row;
+        align-items:flex-start;
+        gap:14px;
+        padding:14px;
+      }
+      .cert-image-thumb-wrap{
+        max-width:100px;
+        flex:0 0 100px;
+      }
+      .cert-image-thumb{
+        height:80px;
+      }
+      .cert-image-body{
+        gap:6px;
+      }
+      .cert-body-row{
+        flex-wrap:nowrap;
+      }
+      .cert-body-row p{
+        white-space:nowrap;
+        overflow:hidden;
+        text-overflow:ellipsis;
+      }
+      .cert-body-row .cert-view-link{
+        margin-left:8px;
+      }
+    }
+    /* Fix: remove thin dark line gap under the header wave curve */
+    .page-header-wave{ line-height:0; margin-bottom:-2px; }
+    .page-header-wave svg{ display:block; width:100%; }
+  </style>
 </head>
 <body>
     <header class="page-header">
@@ -171,8 +272,10 @@
           </a>
           <div class="cert-image-body">
             <h4>Certificate of Completion — Web Development Project</h4>
-            <p>Campussutras Private Limited · R V Higher Education and Technical Institute · Sept 2024 · 32 Hours</p>
-            <a class="cert-view-link" href="assets/images/certificates/campus-sutras-web-development.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>Campussutras Private Limited · R V Higher Education and Technical Institute · Sept 2024 · 32 Hours</p>
+              <a class="cert-view-link" href="assets/images/certificates/campus-sutras-web-development.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
@@ -182,8 +285,10 @@
           </a>
           <div class="cert-image-body">
             <h4>Introduction to AI and Technology in Sports</h4>
-            <p>Real Madrid Graduate School, Universidad Europea · Coursera</p>
-            <a class="cert-view-link" href="assets/images/certificates/coursera-ai-sports.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>Real Madrid Graduate School, Universidad Europea · Coursera</p>
+              <a class="cert-view-link" href="assets/images/certificates/coursera-ai-sports.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
@@ -193,8 +298,10 @@
           </a>
           <div class="cert-image-body">
             <h4>Introduction to Hardware and Operating Systems</h4>
-            <p>IBM · Coursera</p>
-            <a class="cert-view-link" href="assets/images/certificates/ibm-hardware-os.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>IBM · Coursera</p>
+              <a class="cert-view-link" href="assets/images/certificates/ibm-hardware-os.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
@@ -204,8 +311,10 @@
           </a>
           <div class="cert-image-body">
             <h4>Prompt Engineering with GPT: Programming for Custom Content</h4>
-            <p>Coursera Project Network</p>
-            <a class="cert-view-link" href="assets/images/certificates/coursera-prompt-engineering.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>Coursera Project Network</p>
+              <a class="cert-view-link" href="assets/images/certificates/coursera-prompt-engineering.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
@@ -215,8 +324,10 @@
           </a>
           <div class="cert-image-body">
             <h4>The Bits and Bytes of Computer Networking</h4>
-            <p>Google · Coursera</p>
-            <a class="cert-view-link" href="assets/images/certificates/google-computer-networking.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>Google · Coursera</p>
+              <a class="cert-view-link" href="assets/images/certificates/google-computer-networking.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
@@ -226,8 +337,23 @@
           </a>
           <div class="cert-image-body">
             <h4>Excel Basics for Beginners: Workbooks, Formatting, Charts and Core Skills</h4>
-            <p>Knowledge Accelerators · Coursera</p>
-            <a class="cert-view-link" href="assets/images/certificates/excel-basics.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            <div class="cert-body-row">
+              <p>Knowledge Accelerators · Coursera</p>
+              <a class="cert-view-link" href="assets/images/certificates/excel-basics.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-image-card">
+          <a class="cert-image-thumb-wrap" href="assets/images/certificates/mern-stack-genai-workshop.jpg" target="_blank" rel="noopener">
+            <img class="cert-image-thumb" src="assets/images/certificates/mern-stack-genai-workshop.jpg" alt="Certificate of Participation — MERN Stack with Generative AI Workshop">
+          </a>
+          <div class="cert-image-body">
+            <h4>MERN Stack with Generative AI Workshop</h4>
+            <div class="cert-body-row">
+              <p>Splen Technologies &amp; Education Pvt. Ltd · IIMT · Aug 24, 2026</p>
+              <a class="cert-view-link" href="assets/images/certificates/mern-stack-genai-workshop.jpg" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate</a>
+            </div>
           </div>
         </div>
 
